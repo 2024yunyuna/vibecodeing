@@ -1,0 +1,14 @@
+[
+  {
+    "id": "git_collab_001",
+    "category": "git_collab",
+    "subcategory": "history-rewrite",
+    "difficulty": "junior_plus",
+    "question_type": "multiple_choice",
+    "prompt": "下面哪些命令会改写提交历史？多个答案用英文逗号分隔。",
+    "options": ["git rebase", "git cherry-pick", "git reset --soft", "git fetch"],
+    "reference_answer": {"correct_options": ["git rebase", "git reset --soft"]},
+    "scoring": {"total": 100, "pass_score": 85},
+    "review_rules": {"retry_until_passed": true, "priority_on_fail": "medium"}
+  }
+]

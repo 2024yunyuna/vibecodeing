@@ -1,0 +1,14 @@
+[
+  {
+    "id": "linux_macos_001",
+    "category": "linux_macos",
+    "subcategory": "port-inspection",
+    "difficulty": "junior_plus",
+    "question_type": "single_choice",
+    "prompt": "在 macOS 或 Linux 中，想查看哪个进程占用了 8080 端口，优先使用哪个命令？",
+    "options": ["lsof -i :8080", "mkdir 8080", "cat /etc/hosts", "touch 8080"],
+    "reference_answer": {"correct_options": ["lsof -i :8080"]},
+    "scoring": {"total": 100, "pass_score": 85},
+    "review_rules": {"retry_until_passed": true, "priority_on_fail": "medium"}
+  }
+]

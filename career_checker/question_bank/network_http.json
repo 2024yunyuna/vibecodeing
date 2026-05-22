@@ -1,0 +1,14 @@
+[
+  {
+    "id": "network_http_001",
+    "category": "network_http",
+    "subcategory": "status-codes",
+    "difficulty": "junior",
+    "question_type": "single_choice",
+    "prompt": "接口创建成功时，HTTP 状态码最常见的是哪个？",
+    "options": ["200", "201", "301", "500"],
+    "reference_answer": {"correct_options": ["201"]},
+    "scoring": {"total": 100, "pass_score": 85},
+    "review_rules": {"retry_until_passed": true, "priority_on_fail": "medium"}
+  }
+]

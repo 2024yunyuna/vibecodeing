@@ -1,0 +1,14 @@
+[
+  {
+    "id": "php_001",
+    "category": "php",
+    "subcategory": "array-functions",
+    "difficulty": "junior",
+    "question_type": "single_choice",
+    "prompt": "下面哪个函数用于统计数组元素个数？",
+    "options": ["sort", "count", "implode", "reset"],
+    "reference_answer": {"correct_options": ["count"]},
+    "scoring": {"total": 100, "pass_score": 85},
+    "review_rules": {"retry_until_passed": true, "priority_on_fail": "medium"}
+  }
+]

@@ -1,0 +1,14 @@
+[
+  {
+    "id": "database_001",
+    "category": "database",
+    "subcategory": "indexes",
+    "difficulty": "junior_plus",
+    "question_type": "single_choice",
+    "prompt": "排查一条 SQL 的执行计划时通常先使用哪个关键字？",
+    "options": ["ROLLBACK", "EXPLAIN", "DESCRIBE USER", "FLUSH"],
+    "reference_answer": {"correct_options": ["EXPLAIN"]},
+    "scoring": {"total": 100, "pass_score": 85},
+    "review_rules": {"retry_until_passed": true, "priority_on_fail": "high"}
+  }
+]

@@ -1,0 +1,14 @@
+[
+  {
+    "id": "laravel_yii_001",
+    "category": "laravel_yii",
+    "subcategory": "n-plus-one",
+    "difficulty": "junior_plus",
+    "question_type": "single_choice",
+    "prompt": "在 Laravel 中为了避免 N+1 查询，通常优先使用什么？",
+    "options": ["with()", "dd()", "abort()", "view()"],
+    "reference_answer": {"correct_options": ["with()"]},
+    "scoring": {"total": 100, "pass_score": 85},
+    "review_rules": {"retry_until_passed": true, "priority_on_fail": "high"}
+  }
+]

@@ -1,0 +1,30 @@
+[
+  {
+    "id": "soft_skills_001",
+    "category": "soft_skills",
+    "subcategory": "task-breakdown",
+    "difficulty": "junior_plus",
+    "question_type": "structured_short_answer",
+    "prompt": "接到“给订单页增加导出功能”的需求时，你会如何拆解任务并同步风险？",
+    "context": "要求按固定结构作答。",
+    "answer_template": [
+      {"slot": "scenario", "label": "场景理解", "required": true},
+      {"slot": "solution", "label": "拆解方案", "required": true},
+      {"slot": "tradeoffs", "label": "风险与沟通", "required": true},
+      {"slot": "boundary", "label": "边界确认", "required": true}
+    ],
+    "reference_answer": {},
+    "scoring": {
+      "total": 100,
+      "pass_score": 85,
+      "slots": [
+        {"slot": "scenario", "weight": 20, "keywords": ["目标", "使用者", "导出范围"]},
+        {"slot": "solution", "weight": 40, "keywords": ["接口", "权限", "异步", "文件生成"]},
+        {"slot": "tradeoffs", "weight": 20, "keywords": ["风险", "沟通", "排期"]},
+        {"slot": "boundary", "weight": 20, "keywords": ["数据量", "格式", "验收标准"]}
+      ],
+      "penalties": []
+    },
+    "review_rules": {"retry_until_passed": true, "priority_on_fail": "medium"}
+  }
+]

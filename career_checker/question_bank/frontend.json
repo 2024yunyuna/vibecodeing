@@ -1,0 +1,14 @@
+[
+  {
+    "id": "frontend_001",
+    "category": "frontend",
+    "subcategory": "event-delegation",
+    "difficulty": "junior_plus",
+    "question_type": "single_choice",
+    "prompt": "列表中有很多动态按钮时，为了减少重复绑定事件，前端更常用什么方案？",
+    "options": ["事件委托", "给每个按钮写一个定时器", "禁用冒泡", "删除 DOM"],
+    "reference_answer": {"correct_options": ["事件委托"]},
+    "scoring": {"total": 100, "pass_score": 85},
+    "review_rules": {"retry_until_passed": true, "priority_on_fail": "medium"}
+  }
+]

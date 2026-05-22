@@ -1,0 +1,30 @@
+[
+  {
+    "id": "ssh_deploy_001",
+    "category": "ssh_deploy",
+    "subcategory": "publickey",
+    "difficulty": "junior_plus",
+    "question_type": "structured_short_answer",
+    "prompt": "你 SSH 登录服务器时报错 Permission denied (publickey)，请给出排查思路。",
+    "context": "目标环境为 Linux 服务器，使用密钥登录。",
+    "answer_template": [
+      {"slot": "possible_causes", "label": "可能原因", "required": true},
+      {"slot": "troubleshooting_steps", "label": "排查步骤", "required": true},
+      {"slot": "fix_plan", "label": "修复方案", "required": true}
+    ],
+    "reference_answer": {},
+    "scoring": {
+      "total": 100,
+      "pass_score": 85,
+      "slots": [
+        {"slot": "possible_causes", "weight": 30, "keywords": ["authorized_keys", "权限", "私钥", "用户名"]},
+        {"slot": "troubleshooting_steps", "weight": 50, "keywords": ["ssh -v", "检查权限", "检查配置", "检查密钥"]},
+        {"slot": "fix_plan", "weight": 20, "keywords": ["修正密钥", "重载 sshd"]}
+      ],
+      "penalties": [
+        {"if_contains": ["重启服务器试试"], "deduct": 10, "reason": "排查路径粗暴"}
+      ]
+    },
+    "review_rules": {"retry_until_passed": true, "priority_on_fail": "high"}
+  }
+]
